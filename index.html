@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hackathon &amp; Project Hub</title>
+  <!-- Link to our external stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- =========================
+       1. TOP NAVIGATION BAR
+       ========================= -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <!-- Brand / Logo -->
+      <a href="#home" class="brand">
+        <span class="brand-icon" aria-hidden="true">&lt;/&gt;</span>
+        <span>Hackathon &amp; Project Hub</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================
+         2. HERO SECTION
+         ========================= -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <span class="hero-badge">B.Tech III-Year CSE (Data Science) &bull; CVR College of Engineering</span>
+        <h1>Welcome to My Hackathon &amp; Project Hub</h1>
+        <p class="hero-subtitle">
+          I am a B.Tech III-year CSE (Data Science) student at CVR College of
+          Engineering building AI automation systems, NLP analytics tools, and
+          full-stack web applications.
+        </p>
+
+        <!-- Hackathon & Coding Achievements -->
+        <div class="hero-achievements" aria-label="Achievements">
+          <p class="achievements-label">Achievements</p>
+          <ul class="achievement-list">
+            <li class="achievement-item">
+              <span class="achievement-dot" aria-hidden="true">&#9733;</span>
+              <span><strong>1st Place</strong> at HackIndia Spark-11</span>
+            </li>
+            <li class="achievement-item">
+              <span class="achievement-dot" aria-hidden="true">&#9733;</span>
+              <span><strong>1st Rank</strong> at Codesprint 2026 (15,000+ participants)</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="#about" class="btn btn-secondary">About Me</a>
+        </div>
+
+        <!-- Profile & Contact Links -->
+        <div class="hero-links" aria-label="Social links">
+          <a href="https://github.com/anudeep-danne" target="_blank" rel="noopener noreferrer" class="social-link">
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/anudeep-danne-7a6ba3376/" target="_blank" rel="noopener noreferrer" class="social-link">
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         3. PROJECT CARDS SECTION
+         ========================= -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Hackathon Projects</h2>
+          <p>Three featured builds spanning AI voice automation, NLP analytics, and knowledge graphs.</p>
+        </div>
+
+        <!-- Search & Tech Filter Controls -->
+        <div class="project-controls">
+          <div class="search-box">
+            <label for="project-search" class="sr-only">Search projects</label>
+            <input
+              type="search"
+              id="project-search"
+              class="search-input"
+              placeholder="Search by title, description, or tech tag..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="filter-buttons" role="group" aria-label="Filter projects by technology">
+            <button type="button" class="filter-btn active" data-tag="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-tag="FastAPI" aria-pressed="false">FastAPI</button>
+            <button type="button" class="filter-btn" data-tag="Python" aria-pressed="false">Python</button>
+            <button type="button" class="filter-btn" data-tag="React" aria-pressed="false">React</button>
+            <button type="button" class="filter-btn" data-tag="AI / NLP" aria-pressed="false">AI / NLP</button>
+          </div>
+        </div>
+
+        <!-- Responsive 3-column grid of project cards -->
+        <div class="project-grid">
+
+          <!-- Project Card 1 -->
+          <article class="project-card" data-categories="AI / NLP">
+            <div class="card-body">
+              <span class="project-meta">Voice &amp; Browser Automation</span>
+              <h3 class="project-title">Vox Agent</h3>
+              <p class="project-description">
+                AI automation engine turning voice and text commands into
+                multi-step actions across 1,000+ web apps and browser portals,
+                with a self-healing execution pipeline and real-time live
+                telemetry.
+              </p>
+
+              <!-- Tech stack tags -->
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>FastAPI</li>
+                <li>Playwright</li>
+                <li>ComposioSDK</li>
+                <li>WebSockets</li>
+              </ul>
+            </div>
+
+            <div class="card-footer">
+              <a href="#project-1" class="btn btn-outline">View Details</a>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card" data-categories="AI / NLP">
+            <div class="card-body">
+              <span class="project-meta">Data Analytics &amp; NLP</span>
+              <h3 class="project-title">WhatsApp Chat Analyzer</h3>
+              <p class="project-description">
+                Web-based analytics tool processing exported WhatsApp chat files
+                with data preprocessing pipelines, interactive visualizations
+                (activity trends, active users, emojis, word frequency), word
+                cloud generation, and statistical dashboards.
+              </p>
+
+              <!-- Tech stack tags -->
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Python</li>
+                <li>Streamlit</li>
+                <li>Pandas</li>
+                <li>Matplotlib</li>
+                <li>NLP</li>
+              </ul>
+            </div>
+
+            <div class="card-footer">
+              <a href="#project-2" class="btn btn-outline">View Details</a>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card">
+            <div class="card-body">
+              <span class="project-meta">Knowledge Graph &amp; Journaling</span>
+              <h3 class="project-title">Deja</h3>
+              <p class="project-description">
+                Hybrid journal app combining a chronological timeline with a
+                semantic knowledge graph using Cognee Open Source and Cloud
+                APIs, plus a conversational Oracle and Blindspots engine to
+                uncover multi-year behavioral patterns.
+              </p>
+
+              <!-- Tech stack tags -->
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>React</li>
+                <li>FastAPI</li>
+                <li>Node.js</li>
+                <li>Cognee</li>
+              </ul>
+            </div>
+
+            <div class="card-footer">
+              <a href="#project-3" class="btn btn-outline">View Details</a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Shown by script.js when no cards match the search or tag filter -->
+        <p id="no-results" class="no-results" hidden>
+          No projects match your current search or filter.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================
+         4. CONTACT SECTION
+         ========================= -->
+    <section id="contact" class="contact-section">
+      <div class="container contact-box">
+        <h2>Contact</h2>
+        <p class="contact-subtitle">
+          Open to hackathons, internships, and collaborative builds. Reach out directly:
+        </p>
+
+        <div class="contact-grid">
+          <a href="tel:+917396114485" class="contact-item">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">+917396114485</span>
+          </a>
+
+          <a href="mailto:danneanudeep3@gmail.com" class="contact-item">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">danneanudeep3@gmail.com</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         5. ABOUT SECTION
+         ========================= -->
+    <section id="about" class="about-section">
+      <div class="container about-box">
+        <h2>About Me</h2>
+        <p>
+          I like turning messy ideas into working prototypes quickly, combining
+          strong problem-solving and data/AI tools with Python, FastAPI, React,
+          Node.js, and SQL databases to build practical software. Outside of
+          shipping hackathon builds, I enjoy sharpening my DSA and core CS
+          fundamentals, exploring new automation and analytics workflows, and
+          collaborating with builders on ambitious projects&mdash;feel free to
+          connect with me on
+          <a href="https://github.com/anudeep-danne" target="_blank" rel="noopener noreferrer">GitHub</a>,
+          <a href="https://www.linkedin.com/in/anudeep-danne-7a6ba3376/" target="_blank" rel="noopener noreferrer">LinkedIn</a>,
+          or at <a href="mailto:danneanudeep32@gmail.com">danneanudeep32@gmail.com</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       5. FOOTER
+       ========================= -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Hackathon &amp; Project Hub. Built with clean HTML &amp; CSS.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       6. PURE-CSS PROJECT DETAIL MODALS (No JavaScript needed!)
+       Clicking "View Details" jumps to #project-1 / #project-2 / #project-3,
+       and the CSS :target selector displays the matching overlay.
+       ========================================================= -->
+  <div id="project-1" class="modal" role="dialog" aria-labelledby="modal-title-1">
+    <div class="modal-card">
+      <h3 id="modal-title-1">Vox Agent</h3>
+      <p>
+        AI automation engine turning voice and text commands into multi-step
+        actions across 1,000+ web apps and browser portals, backed by FastAPI,
+        Playwright, ComposioSDK, and WebSockets for a self-healing execution
+        pipeline and real-time live telemetry.
+      </p>
+      <a href="#projects" class="btn btn-primary">Close</a>
+    </div>
+  </div>
+
+  <div id="project-2" class="modal" role="dialog" aria-labelledby="modal-title-2">
+    <div class="modal-card">
+      <h3 id="modal-title-2">WhatsApp Chat Analyzer</h3>
+      <p>
+        Web-based analytics tool built with Python, Streamlit, Pandas,
+        Matplotlib, and NLP that processes exported WhatsApp chat files into
+        activity trends, active-user breakdowns, emoji stats, word clouds, and
+        interactive statistical dashboards.
+      </p>
+      <a href="#projects" class="btn btn-primary">Close</a>
+    </div>
+  </div>
+
+  <div id="project-3" class="modal" role="dialog" aria-labelledby="modal-title-3">
+    <div class="modal-card">
+      <h3 id="modal-title-3">Deja</h3>
+      <p>
+        Hybrid journal app built with React, FastAPI, Node.js, and Cognee that
+        pairs a chronological timeline with a semantic knowledge graph, a
+        conversational Oracle, and a Blindspots engine to uncover multi-year
+        behavioral patterns.
+      </p>
+      <a href="#projects" class="btn btn-primary">Close</a>
+    </div>
+  </div>
+
+  <!-- External JavaScript for live search & tag filtering -->
+  <script src="script.js"></script>
+</body>
+
+</html>
